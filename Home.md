@@ -7,7 +7,7 @@ Welcome to the Simple Voice Acting wiki!
 ### How to use
 1. Add a new locale in `Locales`
 2. Select `Language`
-3. Add new tasks to `Tasks` (you can also add task via code)
+3. Add new tasks to `Tasks` (you can also add tasks via code)
 4. Press `Run scheduled`
 
 ### Script reference
