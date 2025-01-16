@@ -11,5 +11,8 @@ Welcome to the Simple Voice Acting wiki!
 4. Press `Run scheduled`
 
 ### Script reference
-You can make a reference to `VoiceActingEditor` (ScriptableObject) in your MonoBehaviour script or load it with `AssetDatabase.LoadAssetAtPath`.
-Then you can programmatically manage tasks. Don't forget to call `EditorUtility.SetDirty` after making any changes.
+You can make a reference to `VoiceActingEditor` (ScriptableObject) in your MonoBehaviour script or load it with `AssetDatabase.LoadAssetAtPath`. Then you can programmatically manage tasks. Don't forget to call `EditorUtility.SetDirty` after making any changes.
+
+| Method | Arguments | Description |
+| :--- | :--- | :--- |
+| GetAudioClip | string taskId, SystemLanguage language | Returns voiced text for the given task ID and language. |
