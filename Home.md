@@ -10,9 +10,17 @@ Welcome to the Simple Voice Acting wiki!
 3. Add new tasks to `Tasks` (you can also add tasks via code)
 4. Press `Run scheduled`
 
+### Limits
+* 64 chars per task for the demo mode
+* 256 chars per task if Invoice Number provided
+* 100.000 chars per months if Invoice Number provided
+
 ### Script reference
 You can make a reference to `VoiceActingEditor` (ScriptableObject) in your MonoBehaviour script or load it with `AssetDatabase.LoadAssetAtPath`. Then you can programmatically manage tasks. Don't forget to call `EditorUtility.SetDirty` after making any changes.
 
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
 | GetAudioClip | string taskId, SystemLanguage language | Returns voiced text for the given task ID and language. |
+
+### Warranty
+We guarantee that our AI backend will be active for 6 months after making your purchase. The period may be extended for unlimited times in case of good asset sales.
