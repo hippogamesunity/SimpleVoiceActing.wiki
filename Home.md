@@ -11,7 +11,6 @@ Welcome to the Simple Voice Acting wiki!
 4. Press `Run scheduled`
 
 ### Limits
-* 64 chars per task for the demo mode
 * 256 chars per task if Invoice Number provided
 * 100.000 chars per month if Invoice Number provided
 
