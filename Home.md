@@ -13,7 +13,7 @@ Welcome to the Simple Voice Acting wiki!
 ### Limits
 * 64 chars per task for the demo mode
 * 256 chars per task if Invoice Number provided
-* 100.000 chars per months if Invoice Number provided
+* 100.000 chars per month if Invoice Number provided
 
 ### Script reference
 You can make a reference to `VoiceActingEditor` (ScriptableObject) in your MonoBehaviour script or load it with `AssetDatabase.LoadAssetAtPath`. Then you can programmatically manage tasks. Don't forget to call `EditorUtility.SetDirty` after making any changes.
