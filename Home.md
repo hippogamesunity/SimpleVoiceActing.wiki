@@ -21,5 +21,5 @@ You can make a reference to `VoiceActingEditor` (ScriptableObject) in your MonoB
 | :--- | :--- | :--- |
 | GetAudioClip | string taskId, SystemLanguage language | Returns voiced text for the given task ID and language. |
 
-### Warranty
+### Limited warranty
 We guarantee that our AI backend will be active for 6 months after making your purchase. The period may be extended for unlimited times in case of good asset sales.
