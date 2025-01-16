@@ -1,7 +1,7 @@
 Welcome to the Simple Voice Acting wiki!
 
 ### Quick start
-1. At first, you need to get `Invoice Number`. Visit https://assetstore.unity.com/orders, find `Simple Voice Acting` in `Order History` and copy `Invoice Number`
+1. At first, you need to get `Invoice Number`. Visit https://assetstore.unity.com/orders, find `Simple Voice Acting` in `Order History` and copy `Invoice Number`. It should look like `IN000000000000`.
 2. Return to Unity and find `VoiceActingManager` (ScriptableObject) inside the asset folder root. Paste your `Invoice Number`.
 
 ### How to use
@@ -11,3 +11,5 @@ Welcome to the Simple Voice Acting wiki!
 4. Press `Run scheduled`
 
 ### Script reference
+You can make a reference to `VoiceActingEditor` (ScriptableObject) in your MonoBehaviour script or load it with `AssetDatabase.LoadAssetAtPath`.
+Then you can programmatically manage tasks. Don't forget to call `EditorUtility.SetDirty` after making any changes.
