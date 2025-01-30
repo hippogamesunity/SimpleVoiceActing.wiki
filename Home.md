@@ -23,3 +23,6 @@ You can make a reference to `VoiceActingEditor` (ScriptableObject) in your MonoB
 
 ### Limited warranty
 We guarantee that our AI backend will be active for 6 months after making your purchase. The period may be extended for unlimited times in case of good asset sales.
+
+### Support
+[Discord](https://discord.gg/4ht2AhW)
