@@ -8,7 +8,7 @@ Welcome to the Simple Voice Acting wiki!
 1. Find `VoiceActingManager` (ScriptableObejct) inside the asset folder (or create a new instance)
 2. Paste your `Invoice Number`
 3. Add a new locale in `Locales` (or use `English`)
-4. Select `Language`
+4. Set `Language`
 5. Add new tasks to `Tasks` (you can also add tasks via code)
 6. Set `Scheduled` to `True` for tasks you want to execute
 7. Press `Run scheduled`
