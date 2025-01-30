@@ -26,3 +26,4 @@ We guarantee that our AI backend will be active for 6 months after making your p
 
 ### Support
 * [Discord](https://discord.gg/4ht2AhW)
+* hippogamesunity@gmail.com
