@@ -5,10 +5,13 @@ Welcome to the Simple Voice Acting wiki!
 2. Return to Unity and find `VoiceActingManager` (ScriptableObject) inside the asset folder root. Paste your `Invoice Number`.
 
 ### How to use
-1. Add a new locale in `Locales`
-2. Select `Language`
-3. Add new tasks to `Tasks` (you can also add tasks via code)
-4. Press `Run scheduled`
+1. Find `VoiceActingManager` (ScriptableObejct) inside the asset folder (or create a new instance)
+2. Paste your `Invoice Number`
+3. Add a new locale in `Locales` (or use `English`)
+4. Select `Language`
+5. Add new tasks to `Tasks` (you can also add tasks via code)
+6. Set `Scheduled` to `True` for tasks you want to execute
+7. Press `Run scheduled`
 
 ### Limits
 * 256 chars per task if Invoice Number provided
